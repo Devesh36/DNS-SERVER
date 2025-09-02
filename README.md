@@ -1,37 +1,69 @@
-[![progress-banner](https://backend.codecrafters.io/progress/dns-server/30533094-66fc-41b8-8015-34da720a3afa)](https://app.codecrafters.io/users/codecrafters-bot?r=2qF)
 
-This is a starting point for JavaScript solutions to the
-["Build Your Own DNS server" Challenge](https://app.codecrafters.io/courses/dns-server/overview).
+# DNS Server 
 
-In this challenge, you'll build a DNS server that's capable of parsing and
-creating DNS packets, responding to DNS queries, handling various record types
-and doing recursive resolve. Along the way we'll learn about the DNS protocol,
-DNS packet format, root servers, authoritative servers, forwarding servers,
-various record types (A, AAAA, CNAME, etc) and more.
+![DNS Server Cover](https://media.licdn.com/dms/image/v2/D4D12AQFhGGop9RcyTA/article-cover_image-shrink_720_1280/B4DZYZjcN5GwAI-/0/1744185443957?e=1762387200&v=beta&t=fbbUVY3mb_xF_ljQdJBNogO1BkLa-XwDW9KcuTxAfZo)
 
-**Note**: If you're viewing this repo on GitHub, head over to
-[codecrafters.io](https://codecrafters.io) to try the challenge.
 
-# Passing the first stage
+The goal of this challenge is to **implement a DNS server from scratch** in JavaScript.  
 
-The entry point for your `your_program.sh` implementation is in `app/main.js`.
-Study and uncomment the relevant code, and push your changes to pass the first
-stage:
+***
 
-```sh
-git commit -am "pass 1st stage" # any msg
-git push origin master
+## 🚀 What You’ll Build
+Your DNS server will be capable of:
+- Parsing and constructing **DNS packets**
+- Responding to DNS queries
+- Handling various **record types** (A, AAAA, CNAME, etc.)
+- Implementing recursive resolution
+- Learning about **root servers**, **authoritative servers**, and **forwarding servers**
+
+***
+
+## 🏁 Getting Started
+
+### 1. Entry Point
+The main entry point for your implementation is:
+```
+app/main.js
 ```
 
-Time to move on to the next stage!
+***
 
-# Stage 2 & beyond
+## 🔄 Stage 2 & Beyond
+For later stages:
 
-Note: This section is for stages 2 and beyond.
+1. Make sure you have **Node.js v21+** installed.
+2. Run your program:
+   ```sh
+   ./your_program.sh
+   ```
+Test results will be streamed directly to your terminal.
 
-1. Ensure you have `node (21)` installed locally
-1. Run `./your_program.sh` to run your program, which is implemented in
-   `app/main.js`.
-1. Commit your changes and run `git push origin master` to submit your solution
-   to CodeCrafters. Test output will be streamed to your terminal.
-# DNS-SERVER
+***
+
+## 📚 Learning Outcomes
+By the end of this project, you’ll understand:
+- The DNS protocol and packet formats  
+- How recursive and iterative resolution works  
+- The role of root, authoritative, and caching DNS servers  
+- Practical low-level networking in JavaScript  
+
+***
+
+## 🙏 Credits
+This project is built as part of the  
+👉 [**CodeCrafters “Build Your Own DNS Server” Challenge**](https://codecrafters.io)  
+
+Huge thanks to **CodeCrafters** for creating this hands-on challenge that makes complex systems approachable!  
+
+***
+
+## 🛠️ Project Status
+- Current Stage: **Completed** 
+- Challenge Platform: **[CodeCrafters.io](https://codecrafters.io)**  
+
+***
+
+✨ Happy hacking & learning DNS inside-out! ✨  
+
+***
+
